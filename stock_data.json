@@ -41,67 +41,67 @@
   },
   {
     "symbol": "AMZN",
-    "name": "AMZN",
-    "current_price": "N/A",
-    "change": 0,
-    "percentage_change": 0,
-    "logo": null
+    "name": "Amazon.com Inc",
+    "current_price": 250.29,
+    "change": -0.58,
+    "percentage_change": -0.2312,
+    "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/AMZN.png"
   },
   {
     "symbol": "APP",
-    "name": "APP",
-    "current_price": "N/A",
-    "change": 0,
-    "percentage_change": 0,
-    "logo": null
+    "name": "AppLovin Corporation",
+    "current_price": 448.21,
+    "change": 15.67,
+    "percentage_change": 3.6228,
+    "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/APP.png"
   },
   {
     "symbol": "ARM",
-    "name": "ARM",
-    "current_price": "N/A",
-    "change": 0,
-    "percentage_change": 0,
-    "logo": null
+    "name": "ARM Holdings PLC",
+    "current_price": 170.79,
+    "change": 14.35,
+    "percentage_change": 9.1728,
+    "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/950867383596.png"
   },
   {
     "symbol": "ASML",
-    "name": "ASML",
-    "current_price": "N/A",
-    "change": 0,
-    "percentage_change": 0,
-    "logo": null
+    "name": "ASML Holding NV",
+    "current_price": 1329.46,
+    "change": 57.47,
+    "percentage_change": 4.5181,
+    "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/ASML.AS.png"
   },
   {
     "symbol": "AVGO",
-    "name": "AVGO",
-    "current_price": "N/A",
-    "change": 0,
-    "percentage_change": 0,
-    "logo": null
+    "name": "Broadcom Inc",
+    "current_price": 360.68,
+    "change": 10.73,
+    "percentage_change": 3.0662,
+    "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/AVGO.png"
   },
   {
     "symbol": "AXON",
-    "name": "AXON",
-    "current_price": "N/A",
-    "change": 0,
-    "percentage_change": 0,
-    "logo": null
+    "name": "Axon Enterprise, Inc.",
+    "current_price": 391.28,
+    "change": -0.66,
+    "percentage_change": -0.1684,
+    "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/AXON.png"
   },
   {
     "symbol": "AXP",
-    "name": "AXP",
-    "current_price": "N/A",
-    "change": 0,
-    "percentage_change": 0,
-    "logo": null
+    "name": "American Express Company",
+    "current_price": 289.07,
+    "change": -0.52,
+    "percentage_change": -0.1796,
+    "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/AXP.png"
   },
   {
     "symbol": "BA",
-    "name": "BA",
-    "current_price": "N/A",
-    "change": 0,
-    "percentage_change": 0,
-    "logo": null
+    "name": "Boeing Co",
+    "current_price": 150.52,
+    "change": 0.35,
+    "percentage_change": 0.2331,
+    "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/BA.png"
   },
   {
     "symbol": "BKNG",
