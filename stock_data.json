@@ -857,11 +857,11 @@
   },
   {
     "symbol": "V",
-    "name": "Visa Inc.",
-    "current_price": 434.24,
-    "change": -8.87,
-    "percentage_change": -2.0018,
-    "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/V.png"
+    "name": "V",
+    "current_price": "N/A",
+    "change": 0,
+    "percentage_change": 0,
+    "logo": null
   },
   {
     "symbol": "VRSK",
